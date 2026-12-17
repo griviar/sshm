@@ -2,7 +2,7 @@ package ui
 
 import (
 	"fmt"
-	"github.com/Gu1llaum-3/sshm/internal/connectivity"
+	"github.com/griviar/sshm/internal/connectivity"
 	"strings"
 	"time"
 )

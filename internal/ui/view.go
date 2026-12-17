@@ -55,10 +55,7 @@ func (m Model) renderListView() string {
 	// Build the interface components
 	components := []string{}
 
-	// Add the ASCII title
-	components = append(components, m.styles.Header.Render(asciiTitle))
-
-	// Add update notification if available (between title and search)
+	// Add update notification if available
 	if m.updateInfo != nil && m.updateInfo.Available {
 		updateText := fmt.Sprintf("🚀 Update available: %s → %s",
 			m.updateInfo.CurrentVer,

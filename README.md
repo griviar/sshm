@@ -7,13 +7,15 @@
 # 🚀 SSHM - SSH Manager
 
 [![Go](https://img.shields.io/badge/Go-1.27+-00ADD8?style=for-the-badge&logo=go)](https://golang.org/)
-[![Release](https://img.shields.io/github/v/release/Gu1llaum-3/sshm?style=for-the-badge)](https://github.com/Gu1llaum-3/sshm/releases)
-[![License](https://img.shields.io/github/license/Gu1llaum-3/sshm?style=for-the-badge)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)](https://github.com/Gu1llaum-3/sshm/releases)
+[![Release](https://img.shields.io/github/v/release/griviar/sshm?style=for-the-badge)](https://github.com/griviar/sshm/releases)
+[![License](https://img.shields.io/github/license/griviar/sshm?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)](https://github.com/griviar/sshm/releases)
 
 > **A modern, interactive SSH Manager for your terminal** 🔥
 
 SSHM is a beautiful command-line tool that transforms how you manage and connect to your SSH hosts. Built with Go and featuring an intuitive TUI interface, it makes SSH connection management effortless and enjoyable.
+
+This is a fork of [Gu1llaum-3/sshm](https://github.com/Gu1llaum-3/sshm), maintained under the original MIT license.
 
 <p align="center">
     <a href="images/sshm.gif" target="_blank">
@@ -53,19 +55,14 @@ SSHM is a beautiful command-line tool that transforms how you manage and connect
 
 ### Installation
 
-**Homebrew (Recommended for macOS):**
-```bash
-brew install Gu1llaum-3/sshm/sshm
-```
-
 **Unix/Linux/macOS (One-line install):**
 ```bash
-curl -sSL https://raw.githubusercontent.com/Gu1llaum-3/sshm/main/install/unix.sh | bash
+curl -sSL https://raw.githubusercontent.com/griviar/sshm/main/install/unix.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/Gu1llaum-3/sshm/main/install/windows.ps1 | iex
+irm https://raw.githubusercontent.com/griviar/sshm/main/install/windows.ps1 | iex
 ```
 
 **Alternative methods:**
@@ -73,18 +70,18 @@ irm https://raw.githubusercontent.com/Gu1llaum-3/sshm/main/install/windows.ps1 |
 *Linux/macOS:*
 ```bash
 # Download specific release
-wget https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-linux-amd64.tar.gz
+wget https://github.com/griviar/sshm/releases/latest/download/sshm_Linux_x86_64.tar.gz
 
 # Extract and install
-tar -xzf sshm-linux-amd64.tar.gz
-sudo mv sshm-linux-amd64 /usr/local/bin/sshm
+tar -xzf sshm_Linux_x86_64.tar.gz
+sudo mv sshm /usr/local/bin/sshm
 ```
 
 *Windows:*
 ```powershell
 # Download and extract
-Invoke-WebRequest -Uri "https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-windows-amd64.zip" -OutFile "sshm-windows-amd64.zip"
-Expand-Archive sshm-windows-amd64.zip -DestinationPath C:\tools\
+Invoke-WebRequest -Uri "https://github.com/griviar/sshm/releases/latest/download/sshm_Windows_x86_64.zip" -OutFile "sshm_Windows_x86_64.zip"
+Expand-Archive sshm_Windows_x86_64.zip -DestinationPath C:\tools\
 # Add C:\tools to your PATH environment variable
 ```
 
@@ -734,7 +731,7 @@ If no configuration file exists, SSHM will automatically create one with default
 
 ```bash
 # Clone the repository
-git clone https://github.com/Gu1llaum-3/sshm.git
+git clone https://github.com/griviar/sshm.git
 cd sshm
 
 # Build the binary
@@ -811,12 +808,12 @@ Automated releases are built for multiple platforms:
 
 | Platform | Architecture | Download |
 |----------|-------------|----------|
-| Linux | AMD64 | [sshm-linux-amd64.tar.gz](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-linux-amd64.tar.gz) |
-| Linux | ARM64 | [sshm-linux-arm64.tar.gz](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-linux-arm64.tar.gz) |
-| macOS | Intel | [sshm-darwin-amd64.tar.gz](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-darwin-amd64.tar.gz) |
-| macOS | Apple Silicon | [sshm-darwin-arm64.tar.gz](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-darwin-arm64.tar.gz) |
-| Windows | AMD64 | [sshm-windows-amd64.zip](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-windows-amd64.zip) |
-| Windows | ARM64 | [sshm-windows-arm64.zip](https://github.com/Gu1llaum-3/sshm/releases/latest/download/sshm-windows-arm64.zip) |
+| Linux | AMD64 | [sshm_Linux_x86_64.tar.gz](https://github.com/griviar/sshm/releases/latest/download/sshm_Linux_x86_64.tar.gz) |
+| Linux | ARM64 | [sshm_Linux_arm64.tar.gz](https://github.com/griviar/sshm/releases/latest/download/sshm_Linux_arm64.tar.gz) |
+| macOS | Intel | [sshm_Darwin_x86_64.tar.gz](https://github.com/griviar/sshm/releases/latest/download/sshm_Darwin_x86_64.tar.gz) |
+| macOS | Apple Silicon | [sshm_Darwin_arm64.tar.gz](https://github.com/griviar/sshm/releases/latest/download/sshm_Darwin_arm64.tar.gz) |
+| Windows | AMD64 | [sshm_Windows_x86_64.zip](https://github.com/griviar/sshm/releases/latest/download/sshm_Windows_x86_64.zip) |
+| Windows | 386 | [sshm_Windows_i386.zip](https://github.com/griviar/sshm/releases/latest/download/sshm_Windows_i386.zip) |
 
 ## 🤝 Contributing
 

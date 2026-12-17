@@ -8,9 +8,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/Gu1llaum-3/sshm/internal/config"
-	"github.com/Gu1llaum-3/sshm/internal/history"
-	"github.com/Gu1llaum-3/sshm/internal/ui"
+	"github.com/griviar/sshm/internal/config"
+	"github.com/griviar/sshm/internal/history"
+	"github.com/griviar/sshm/internal/ui"
 
 	"github.com/spf13/cobra"
 )

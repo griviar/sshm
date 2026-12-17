@@ -3,8 +3,8 @@ package ui
 import (
 	"strings"
 
-	"github.com/Gu1llaum-3/sshm/internal/config"
-	"github.com/Gu1llaum-3/sshm/internal/history"
+	"github.com/griviar/sshm/internal/config"
+	"github.com/griviar/sshm/internal/history"
 
 	"github.com/charmbracelet/bubbles/table"
 )
@@ -177,14 +177,13 @@ func (m *Model) updateTableHeight() {
 
 	// Calculate dynamic table height based on terminal size
 	// Layout breakdown:
-	// - ASCII title: 5 lines (1 empty + 4 text lines)
 	// - Update banner : 1 line (if present)
 	// - Search bar: 1 line
 	// - Help text: 1 line
 	// - App margins/spacing: 3 lines
 	// - Safety margin: 3 lines (to ensure UI elements are always visible)
-	// Total reserved: 14 lines minimum to preserve essential UI elements
-	reservedHeight := 14
+	// Total reserved: 9 lines minimum to preserve essential UI elements
+	reservedHeight := 9
 	availableHeight := m.height - reservedHeight
 	hostCount := len(m.table.Rows())
 

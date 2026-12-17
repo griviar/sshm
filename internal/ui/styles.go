@@ -130,11 +130,3 @@ func NewStyles(width int) Styles {
 			Padding(0, 2),
 	}
 }
-
-// Application ASCII title
-const asciiTitle = `
- _____ _____ __ __ _____
-|   __|   __|  |  |     |
-|__   |__   |     | | | |
-|_____|_____|__|__|_|_|_|
-`
